@@ -1,0 +1,213 @@
+@prefix ofds: <https://standard.ofds.info/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix org: <http://www.w3.org/ns/org#> .
+
+<https://standard.ofds.info/ontology> a owl:Ontology ;
+    owl:versionInfo "0.4.0"^^xsd:string ;
+    owl:versionIRI <https://standard.ofds.info/ontology/0.4.0> ;
+    rdfs:label "Open Fiber Data Standard (OFDS) Ontology"@en ;
+    dcterms:title "Open Fiber Data Standard (OFDS) Ontology"@en ;
+    dcterms:description "An OWL2 ontology representing the data model of the Open Fiber Data Standard, Draft 0.4.0."@en ;
+    dcterms:publisher "Open Data Services" ;
+    dcterms:license "https://creativecommons.org/licenses/by/4.0/" ;
+    dcterms:created "2026-03-05"^^xsd:date ;
+    dcterms:issued "2026-03-05"^^xsd:date .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+# Network Components
+ofds:hasNode a owl:ObjectProperty ;
+    rdfs:label "has node" .
+
+ofds:hasSpan a owl:ObjectProperty ;
+    rdfs:label "has span" .
+
+ofds:hasPhase a owl:ObjectProperty ;
+    rdfs:label "has phase" .
+
+# Topology
+ofds:startsAt a owl:ObjectProperty ;
+    rdfs:label "starts at" .
+
+ofds:endsAt a owl:ObjectProperty ;
+    rdfs:label "ends at" .
+
+# Organizational Roles
+ofds:transmissionMediumOwnedBy a owl:ObjectProperty ;
+    rdfs:label "transmission medium owned by" .
+
+ofds:supportingInfrastructureOwnedBy a owl:ObjectProperty ;
+    rdfs:label "supporting infrastructure owned by" .
+
+ofds:networkProvider a owl:ObjectProperty ;
+    rdfs:label "network provider" .
+
+ofds:installedBy a owl:ObjectProperty ;
+    rdfs:label "installed by" .
+
+ofds:financedBy a owl:ObjectProperty ;
+    rdfs:label "financed by" .
+
+# Documentation & Assets
+ofds:hasDocument a owl:ObjectProperty ;
+    rdfs:label "has document" .
+
+# Physical Characteristics (linking to SKOS concepts)
+ofds:type a owl:ObjectProperty ;
+    rdfs:label "type" .
+
+ofds:technologies a owl:ObjectProperty ;
+    rdfs:label "technologies" .
+
+ofds:transmissionMedium a owl:ObjectProperty ;
+    rdfs:label "transmission medium" .
+
+ofds:deployment a owl:ObjectProperty ;
+    rdfs:label "deployment" .
+
+ofds:codeployment a owl:ObjectProperty ;
+    rdfs:label "codeployment" .
+
+ofds:cableType a owl:ObjectProperty ;
+    rdfs:label "cable type" .
+
+ofds:fibreType a owl:ObjectProperty ;
+    rdfs:label "fibre type" .
+
+ofds:countries a owl:ObjectProperty ;
+    rdfs:label "countries" .
+
+ofds:format a owl:ObjectProperty ;
+    rdfs:label "format" .
+
+ofds:location a owl:ObjectProperty ;
+    rdfs:label "location" .
+
+ofds:route a owl:ObjectProperty ;
+    rdfs:label "route" .
+
+ofds:supportingInfrastructureType a owl:ObjectProperty ;
+    rdfs:label "supporting infrastructure type" .
+
+#################################################################
+#    Data Properties
+#################################################################
+
+ofds:id a owl:DatatypeProperty ;
+    rdfs:label "id" ;
+    rdfs:comment "A locally-unique identifier for the entity." .
+
+ofds:name a owl:DatatypeProperty ;
+    rdfs:label "name" .
+
+ofds:status a owl:DatatypeProperty ;
+    rdfs:label "status" .
+
+ofds:description a owl:DatatypeProperty ;
+    rdfs:label "description" .
+
+ofds:identifier a owl:DatatypeProperty ;
+    rdfs:label "identifier" ;
+    rdfs:comment "A local identifier for this entity in an internal system." .
+
+ofds:website a owl:DatatypeProperty ;
+    rdfs:label "website" .
+
+ofds:language a owl:DatatypeProperty ;
+    rdfs:label "language" .
+
+ofds:accessPoint a owl:DatatypeProperty ;
+    rdfs:label "access point" .
+
+ofds:power a owl:DatatypeProperty ;
+    rdfs:label "power availability" .
+
+ofds:readyForServiceDate a owl:DatatypeProperty ;
+    rdfs:label "ready for service date" .
+
+ofds:directed a owl:DatatypeProperty ;
+    rdfs:label "directed" .
+
+ofds:darkFibre a owl:DatatypeProperty ;
+    rdfs:label "dark fibre availability" .
+
+ofds:fibreCount a owl:DatatypeProperty ;
+    rdfs:label "fibre count" .
+
+ofds:fibreLength a owl:DatatypeProperty ;
+    rdfs:label "fibre length" .
+
+ofds:capacity a owl:DatatypeProperty ;
+    rdfs:label "capacity" .
+
+ofds:url a owl:DatatypeProperty ;
+    rdfs:label "url" .
+
+ofds:title a owl:DatatypeProperty ;
+    rdfs:label "title" .
+
+ofds:dateSigned a owl:DatatypeProperty ;
+    rdfs:label "date signed" .
+
+ofds:yearSigned a owl:DatatypeProperty ;
+    rdfs:label "year signed" .
+
+ofds:termYears a owl:DatatypeProperty ;
+    rdfs:label "term years" .
+
+ofds:indefiniteTerm a owl:DatatypeProperty ;
+    rdfs:label "indefinite term" .
+
+ofds:costPerMetre a owl:DatatypeProperty ;
+    rdfs:label "cost per metre" .
+
+ofds:totalCost a owl:DatatypeProperty ;
+    rdfs:label "total cost" .
+
+#################################################################
+#    Classes
+#################################################################
+
+ofds:Network a owl:Class ;
+    rdfs:label "Network" ;
+    rdfs:comment "A telecommunication network. A network consists of a set of nodes interconnected by spans." .
+
+ofds:Phase a owl:Class ;
+    rdfs:label "Phase" ;
+    rdfs:comment "A set of nodes and/or spans deployed as a group." .
+
+ofds:Node a owl:Class ;
+    rdfs:subClassOf geo:Feature ;
+    rdfs:label "Node" ;
+    rdfs:comment "A point within a network. A node may be an access point or may reflect a geographic point at which a span splits, aggregates or crosses a border." .
+
+ofds:Span a owl:Class ;
+    rdfs:subClassOf geo:Feature ;
+    rdfs:label "Span" ;
+    rdfs:comment "A physical connection between two nodes." .
+
+ofds:Organisation a owl:Class ;
+    rdfs:subClassOf org:Organization ;
+    rdfs:label "Organisation" ;
+    rdfs:comment "An organisation involved in the network, such as an owner, provider, or financer." .
+
+ofds:Contract a owl:Class ;
+    rdfs:label "Contract" ;
+    rdfs:comment "An agreement between the public and private sectors to develop a network." .
+
+ofds:Wayleave a owl:Class ;
+    rdfs:label "Wayleave" ;
+    rdfs:comment "A formal agreement that grants network operators rights to install, maintain or operate infrastructure." .
+
+ofds:Document a owl:Class ;
+    rdfs:label "Document" ;
+    rdfs:comment "A piece of electronic or physical matter that provides information or evidence or that serves as an official record." .

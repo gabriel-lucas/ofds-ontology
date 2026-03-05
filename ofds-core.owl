@@ -1,0 +1,237 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://standard.ofds.info/ontology#"
+     xml:base="https://standard.ofds.info/ontology"
+     xmlns:geo="http://www.opengis.net/ont/geosparql#"
+     xmlns:org="http://www.w3.org/ns/org#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:dcterms="http://purl.org/dc/terms/">
+
+    <owl:Ontology rdf:about="https://standard.ofds.info/ontology">
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.4.0</owl:versionInfo>
+        <owl:versionIRI rdf:resource="https://standard.ofds.info/ontology/0.4.0"/>
+        <rdfs:label xml:lang="en">Open Fiber Data Standard (OFDS) Ontology</rdfs:label>
+        <dcterms:title xml:lang="en">Open Fiber Data Standard (OFDS) Ontology</dcterms:title>
+        <dcterms:description xml:lang="en">An OWL2 ontology representing the data model of the Open Fiber Data Standard, Draft 0.4.0.</dcterms:description>
+        <dcterms:publisher>Open Data Services</dcterms:publisher>
+        <dcterms:license>https://creativecommons.org/licenses/by/4.0/</dcterms:license>
+        <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-03-05</dcterms:created>
+        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-03-05</dcterms:issued>
+    </owl:Ontology>
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+     
+    <!-- https://standard.ofds.info/ontology#hasNode -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#hasNode">
+        <rdfs:label>has node</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- https://standard.ofds.info/ontology#hasSpan -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#hasSpan">
+        <rdfs:label>has span</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- https://standard.ofds.info/ontology#hasPhase -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#hasPhase">
+        <rdfs:label>has phase</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- https://standard.ofds.info/ontology#startsAt -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#startsAt">
+        <rdfs:label>starts at</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- https://standard.ofds.info/ontology#endsAt -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#endsAt">
+        <rdfs:label>ends at</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- https://standard.ofds.info/ontology#transmissionMediumOwnedBy -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#transmissionMediumOwnedBy">
+        <rdfs:label>transmission medium owned by</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- https://standard.ofds.info/ontology#supportingInfrastructureOwnedBy -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#supportingInfrastructureOwnedBy">
+        <rdfs:label>supporting infrastructure owned by</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- https://standard.ofds.info/ontology#networkProvider -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#networkProvider">
+        <rdfs:label>network provider</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- https://standard.ofds.info/ontology#installedBy -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#installedBy">
+        <rdfs:label>installed by</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- https://standard.ofds.info/ontology#financedBy -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#financedBy">
+        <rdfs:label>financed by</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- Documentation & Assets -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#hasDocument">
+        <rdfs:label>has document</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- Physical Characteristics -->
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#type">
+        <rdfs:label>type</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#technologies">
+        <rdfs:label>technologies</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#transmissionMedium">
+        <rdfs:label>transmission medium</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#deployment">
+        <rdfs:label>deployment</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#codeployment">
+        <rdfs:label>codeployment</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#cableType">
+        <rdfs:label>cable type</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#fibreType">
+        <rdfs:label>fibre type</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#countries">
+        <rdfs:label>countries</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#format">
+        <rdfs:label>format</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#location">
+        <rdfs:label>location</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#route">
+        <rdfs:label>route</rdfs:label>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="https://standard.ofds.info/ontology#supportingInfrastructureType">
+        <rdfs:label>supporting infrastructure type</rdfs:label>
+    </owl:ObjectProperty>
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <!-- https://standard.ofds.info/ontology#id -->
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#id">
+        <rdfs:comment>A locally-unique identifier for the entity.</rdfs:comment>
+        <rdfs:label>id</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://standard.ofds.info/ontology#name -->
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#name">
+        <rdfs:label>name</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://standard.ofds.info/ontology#status -->
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#status">
+        <rdfs:label>status</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <!-- https://standard.ofds.info/ontology#description -->
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#description">
+        <rdfs:label>description</rdfs:label>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#identifier">
+        <rdfs:comment>A local identifier for this entity in an internal system.</rdfs:comment>
+        <rdfs:label>identifier</rdfs:label>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#website"><rdfs:label>website</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#language"><rdfs:label>language</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#accessPoint"><rdfs:label>access point</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#power"><rdfs:label>power availability</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#readyForServiceDate"><rdfs:label>ready for service date</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#directed"><rdfs:label>directed</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#darkFibre"><rdfs:label>dark fibre availability</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#fibreCount"><rdfs:label>fibre count</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#fibreLength"><rdfs:label>fibre length</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#capacity"><rdfs:label>capacity</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#url"><rdfs:label>url</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#title"><rdfs:label>title</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#dateSigned"><rdfs:label>date signed</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#yearSigned"><rdfs:label>year signed</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#termYears"><rdfs:label>term years</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#indefiniteTerm"><rdfs:label>indefinite term</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#costPerMetre"><rdfs:label>cost per metre</rdfs:label></owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="https://standard.ofds.info/ontology#totalCost"><rdfs:label>total cost</rdfs:label></owl:DatatypeProperty>
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <!-- https://standard.ofds.info/ontology#Contract -->
+    <owl:Class rdf:about="https://standard.ofds.info/ontology#Contract">
+        <rdfs:comment>An agreement between the public and private sectors to develop a network.</rdfs:comment>
+        <rdfs:label>Contract</rdfs:label>
+    </owl:Class>
+
+    <!-- https://standard.ofds.info/ontology#Network -->
+    <owl:Class rdf:about="https://standard.ofds.info/ontology#Network">
+        <rdfs:comment>A telecommunication network. A network consists of a set of nodes interconnected by spans.</rdfs:comment>
+        <rdfs:label>Network</rdfs:label>
+    </owl:Class>
+
+    <!-- https://standard.ofds.info/ontology#Node -->
+    <owl:Class rdf:about="https://standard.ofds.info/ontology#Node">
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:comment>A point within a network. A node may be an access point or may reflect a geographic point at which a span splits, aggregates or crosses a border.</rdfs:comment>
+        <rdfs:label>Node</rdfs:label>
+    </owl:Class>
+
+    <!-- https://standard.ofds.info/ontology#Organisation -->
+    <owl:Class rdf:about="https://standard.ofds.info/ontology#Organisation">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/org#Organization"/>
+        <rdfs:comment>An organisation involved in the network, such as an owner, provider, or financer.</rdfs:comment>
+        <rdfs:label>Organisation</rdfs:label>
+    </owl:Class>
+
+    <!-- https://standard.ofds.info/ontology#Phase -->
+    <owl:Class rdf:about="https://standard.ofds.info/ontology#Phase">
+        <rdfs:comment>A set of nodes and/or spans deployed as a group.</rdfs:comment>
+        <rdfs:label>Phase</rdfs:label>
+    </owl:Class>
+
+    <!-- https://standard.ofds.info/ontology#Span -->
+    <owl:Class rdf:about="https://standard.ofds.info/ontology#Span">
+        <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+        <rdfs:comment>A physical connection between two nodes.</rdfs:comment>
+        <rdfs:label>Span</rdfs:label>
+    </owl:Class>
+
+    <!-- https://standard.ofds.info/ontology#Wayleave -->
+    <owl:Class rdf:about="https://standard.ofds.info/ontology#Wayleave">
+        <rdfs:comment>A formal agreement that grants network operators rights to install, maintain or operate infrastructure.</rdfs:comment>
+        <rdfs:label>Wayleave</rdfs:label>
+    </owl:Class>
+
+    <!-- https://standard.ofds.info/ontology#Document -->
+    <owl:Class rdf:about="https://standard.ofds.info/ontology#Document">
+        <rdfs:comment>A piece of electronic or physical matter that provides information or evidence or that serves as an official record.</rdfs:comment>
+        <rdfs:label>Document</rdfs:label>
+    </owl:Class>
+
+</rdf:RDF>

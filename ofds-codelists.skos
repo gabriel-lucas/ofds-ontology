@@ -1,0 +1,469 @@
+@prefix ofds-code: <https://standard.ofds.info/codelist/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+#################################################################
+# Open Codelists
+#################################################################
+
+### cableType
+ofds-code:CableType a skos:ConceptScheme ;
+    skos:prefLabel "Cable Type"@en ;
+    dcterms:description "Types of cables used in the network."@en .
+
+ofds-code:cableType-opgw a skos:Concept ;
+    skos:inScheme ofds-code:CableType ;
+    skos:prefLabel "Optical Groundwire"@en ;
+    skos:definition "A cable used in overhead power transmission networks that combines the functions of grounding and telecommunications"@en .
+
+ofds-code:cableType-adss a skos:Concept ;
+    skos:inScheme ofds-code:CableType ;
+    skos:prefLabel "All-Dielectric Self-Supporting"@en ;
+    skos:definition "A cable used in overhead power transmission and distribution networks that is strong enough to support itself between structures without using conductive metal elements."@en .
+
+ofds-code:cableType-oppc a skos:Concept ;
+    skos:inScheme ofds-code:CableType ;
+    skos:prefLabel "Optical Phase Conductor"@en ;
+    skos:definition "A cable used in overhead power transmission networks that combines the functions of a phase wire and telecommunications"@en .
+
+ofds-code:cableType-wrappedDielectric a skos:Concept ;
+    skos:inScheme ofds-code:CableType ;
+    skos:prefLabel "Wrapped dielectric"@en ;
+    skos:definition "A cable used in overhead power transmission networks that is wrapped around an existing groundwire or conductor"@en .
+
+ofds-code:cableType-figureEight a skos:Concept ;
+    skos:inScheme ofds-code:CableType ;
+    skos:prefLabel "Figure-8"@en ;
+    skos:definition "A self-supporting cable used in overhead power distribution networks that combines optical fibres with an integrated steel messenger wire in an 8-shaped cross-section."@en .
+
+ofds-code:cableType-opnw a skos:Concept ;
+    skos:inScheme ofds-code:CableType ;
+    skos:prefLabel "Optical Neutral Wire"@en ;
+    skos:definition "A cable used in overhead power distribution networks that combines the functions of a neutral wire and telecommunications"@en .
+
+ofds-code:cableType-opmw a skos:Concept ;
+    skos:inScheme ofds-code:CableType ;
+    skos:prefLabel "Optical Messenger Wire"@en ;
+    skos:definition "A self-supporting cable used in overhead power distribution networks that also supports another cable"@en .
+
+ofds-code:cableType-mass a skos:Concept ;
+    skos:inScheme ofds-code:CableType ;
+    skos:prefLabel "Metallic Aerial Self-Supporting"@en ;
+    skos:definition "A stand-alone cable self-supporting cable used in overhead power distribution networks"@en .
+
+### codeployment
+ofds-code:Codeployment a skos:ConceptScheme ;
+    skos:prefLabel "Codeployment"@en ;
+    dcterms:description "Types of utility or transport infrastructure with which a span is codeployed."@en .
+
+ofds-code:codeployment-wasteWater a skos:Concept ;
+    skos:inScheme ofds-code:Codeployment ;
+    skos:prefLabel "Waste water"@en ;
+    skos:definition "Infrastructure used for the collection and transport of sewage or used water to treatment facilities."@en .
+
+ofds-code:codeployment-drinkingWater a skos:Concept ;
+    skos:inScheme ofds-code:Codeployment ;
+    skos:prefLabel "Drinking water"@en ;
+    skos:definition "Networks dedicated to the distribution of potable water for human consumption."@en .
+
+ofds-code:codeployment-stormWater a skos:Concept ;
+    skos:inScheme ofds-code:Codeployment ;
+    skos:prefLabel "Storm water"@en ;
+    skos:definition "Systems designed to manage and redirect excess rain and ground water from impervious surfaces."@en .
+
+ofds-code:codeployment-gas a skos:Concept ;
+    skos:inScheme ofds-code:Codeployment ;
+    skos:prefLabel "Gas"@en ;
+    skos:definition "Pipelines used for the transport and distribution of natural or manufactured gas."@en .
+
+ofds-code:codeployment-oil a skos:Concept ;
+    skos:inScheme ofds-code:Codeployment ;
+    skos:prefLabel "Oil"@en ;
+    skos:definition "Pipelines used for the transport of crude oil or refined petroleum products."@en .
+
+ofds-code:codeployment-electricity a skos:Concept ;
+    skos:inScheme ofds-code:Codeployment ;
+    skos:prefLabel "Electricity"@en ;
+    skos:definition "High, medium, or low voltage power transmission and distribution lines."@en .
+
+ofds-code:codeployment-road a skos:Concept ;
+    skos:inScheme ofds-code:Codeployment ;
+    skos:prefLabel "Road"@en ;
+    skos:definition "Public or private vehicular thoroughfares, including bridges, tunnels, and associated ducts."@en .
+
+ofds-code:codeployment-rail a skos:Concept ;
+    skos:inScheme ofds-code:Codeployment ;
+    skos:prefLabel "Rail"@en ;
+    skos:definition "Infrastructure related to railway tracks, including corridors, signaling conduits, and embankments."@en .
+
+### contractType
+ofds-code:ContractType a skos:ConceptScheme ;
+    skos:prefLabel "Contract Type"@en ;
+    dcterms:description "The type of a contract."@en .
+
+ofds-code:contractType-ppp a skos:Concept ;
+    skos:inScheme ofds-code:ContractType ;
+    skos:prefLabel "Public Private Partnership (PPP)"@en ;
+    skos:definition "A long-term contract between a private party and a government entity, for providing a public asset or service, in which the private party bears significant risk and management responsibility and remuneration is linked to performance."@en .
+
+ofds-code:contractType-private a skos:Concept ;
+    skos:inScheme ofds-code:ContractType ;
+    skos:prefLabel "Private"@en ;
+    skos:definition "A contract in which the private sector takes ownership of the network and responsibility for its operation."@en .
+
+ofds-code:contractType-public a skos:Concept ;
+    skos:inScheme ofds-code:ContractType ;
+    skos:prefLabel "Public"@en ;
+    skos:definition "A contract in which the public sector owns the network and is responsible for its operation."@en .
+
+### nodeSupportingInfrastructure
+ofds-code:NodeSupportingInfrastructure a skos:ConceptScheme ;
+    skos:prefLabel "Node Supporting Infrastructure"@en ;
+    dcterms:description "The type of supporting infrastructure for a node."@en .
+
+ofds-code:nodeInfra-building a skos:Concept ;
+    skos:inScheme ofds-code:NodeSupportingInfrastructure ;
+    skos:prefLabel "Building"@en ;
+    skos:definition "A structure with a roof and walls, such as an office building or factory."@en .
+
+ofds-code:nodeInfra-cabinet a skos:Concept ;
+    skos:inScheme ofds-code:NodeSupportingInfrastructure ;
+    skos:prefLabel "Cabinet"@en ;
+    skos:definition "A distribution cabinet to which end users are connected by a standard phone line."@en .
+
+ofds-code:nodeInfra-cableWell a skos:Concept ;
+    skos:inScheme ofds-code:NodeSupportingInfrastructure ;
+    skos:prefLabel "Cable well"@en ;
+    skos:definition "An underground structure less than 10 m long for cable and enclosure installation and maintenance that consists of a cover and a main frame. Also known as a chamber or manhole."@en .
+
+ofds-code:nodeInfra-dataCentre a skos:Concept ;
+    skos:inScheme ofds-code:NodeSupportingInfrastructure ;
+    skos:prefLabel "Data centre"@en ;
+    skos:definition "A structure, or group of structures, dedicated to the centralized accommodation, interconnection and operation of information technology and network telecommunications equipment."@en .
+
+ofds-code:nodeInfra-exchange a skos:Concept ;
+    skos:inScheme ofds-code:NodeSupportingInfrastructure ;
+    skos:prefLabel "Exchange"@en ;
+    skos:definition "A telephone exchange."@en .
+
+ofds-code:nodeInfra-pole a skos:Concept ;
+    skos:inScheme ofds-code:NodeSupportingInfrastructure ;
+    skos:prefLabel "Pole"@en ;
+    skos:definition "A support commonly used to carry aerial fibre optic cables or for joint use with electrical power cables in distribution/middle-mile networks."@en .
+
+ofds-code:nodeInfra-pylon a skos:Concept ;
+    skos:inScheme ofds-code:NodeSupportingInfrastructure ;
+    skos:prefLabel "Pylon"@en ;
+    skos:definition "A tall tower-like structure used for carrying electricity cables high above the ground in transmission/backbone networks. Also known as a transmission tower."@en .
+
+ofds-code:nodeInfra-substation a skos:Concept ;
+    skos:inScheme ofds-code:NodeSupportingInfrastructure ;
+    skos:prefLabel "Substation"@en ;
+    skos:definition "An electrical substation."@en .
+
+ofds-code:nodeInfra-tower a skos:Concept ;
+    skos:inScheme ofds-code:NodeSupportingInfrastructure ;
+    skos:prefLabel "Tower"@en ;
+    skos:definition "A ground-based or rooftop structure that supports antennas for sending or receiving radio waves."@en .
+
+### nodeTechnologies
+ofds-code:NodeTechnologies a skos:ConceptScheme ;
+    skos:prefLabel "Node Technologies"@en ;
+    dcterms:description "Active technologies used at a node."@en .
+
+ofds-code:nodeTech-ip a skos:Concept ;
+    skos:inScheme ofds-code:NodeTechnologies ;
+    skos:prefLabel "Internet Protocol"@en ;
+    skos:definition "A network layer protocol that defines the addressing mechanism on the Internet to allow data to be transmitted."@en .
+
+ofds-code:nodeTech-mpls a skos:Concept ;
+    skos:inScheme ofds-code:NodeTechnologies ;
+    skos:prefLabel "Multi-Protocol Label Switching"@en ;
+    skos:definition "A routing technique that directs data from one node to the next based on labels rather than network addresses."@en .
+
+### nodeType
+ofds-code:NodeType a skos:ConceptScheme ;
+    skos:prefLabel "Node Type"@en ;
+    dcterms:description "The function of a node."@en .
+
+ofds-code:nodeType-addDropSite a skos:Concept ;
+    skos:inScheme ofds-code:NodeType ;
+    skos:prefLabel "Add drop site"@en ;
+    skos:definition "A point at which individual digital bit streams can be added to, or dropped from, a multiplexed signal in order to redirect bit streams between network paths."@en .
+
+ofds-code:nodeType-aggregationPoint a skos:Concept ;
+    skos:inScheme ofds-code:NodeType ;
+    skos:prefLabel "Aggregation point"@en ;
+    skos:definition "A point at which multiple fibre optic cables are spliced together. Typically located between an exchange or POP and GPON splitters or end user premises."@en .
+
+ofds-code:nodeType-borderCrossing a skos:Concept ;
+    skos:inScheme ofds-code:NodeType ;
+    skos:prefLabel "Border crossing"@en ;
+    skos:definition "The point at which a fibre cable crosses either an international boundary or the coastline of the operator’s country."@en .
+
+ofds-code:nodeType-cableLanding a skos:Concept ;
+    skos:inScheme ofds-code:NodeType ;
+    skos:prefLabel "Cable landing point"@en ;
+    skos:definition "The location where a submarine or other underwater cable makes landfall."@en .
+
+ofds-code:nodeType-ixp a skos:Concept ;
+    skos:inScheme ofds-code:NodeType ;
+    skos:prefLabel "Internet Exchange Point"@en ;
+    skos:definition "A physical point at which networks such as internet service providers, mobile operators and content delivery networks come together to connect and exchange internet traffic."@en .
+
+ofds-code:nodeType-pop a skos:Concept ;
+    skos:inScheme ofds-code:NodeType ;
+    skos:prefLabel "Point of Presence"@en ;
+    skos:definition "A demarcation point, access point, or physical location at which two or more networks or communication devices share a connection."@en .
+
+ofds-code:nodeType-repeaterSite a skos:Concept ;
+    skos:inScheme ofds-code:NodeType ;
+    skos:prefLabel "Repeater site"@en ;
+    skos:definition "A point at which fibre optic signals are amplified or repeated. Also known as a regeneration facility."@en .
+
+### organisationRole
+ofds-code:OrganisationRole a skos:ConceptScheme ;
+    skos:prefLabel "Organisation Role"@en ;
+    dcterms:description "An organisation's roles in a network."@en .
+
+ofds-code:orgRole-transmissionMediumOwner a skos:Concept ;
+    skos:inScheme ofds-code:OrganisationRole ;
+    skos:prefLabel "Transmission medium owner"@en ;
+    skos:definition "An organisation that owns and maintains the transmission media, i.e fibre cables and passive network equipment such as splitters, combiners and fibre distribution panels."@en .
+
+ofds-code:orgRole-supportingInfrastructureOwner a skos:Concept ;
+    skos:inScheme ofds-code:OrganisationRole ;
+    skos:prefLabel "Supporting infrastructure owner"@en ;
+    skos:definition "An organisation that owns the supporting infrastructure for transmission media, such as ducts, poles, equipment location premises and antenna sites."@en .
+
+ofds-code:orgRole-networkProvider a skos:Concept ;
+    skos:inScheme ofds-code:OrganisationRole ;
+    skos:prefLabel "Network provider"@en ;
+    skos:definition "An organisation that operates the active network infrastructure, i.e. the electrical elements, such as optical transceivers, switches and routers."@en .
+
+ofds-code:orgRole-funder a skos:Concept ;
+    skos:inScheme ofds-code:OrganisationRole ;
+    skos:prefLabel "Funder"@en ;
+    skos:definition "An organisation that provides financing for the development or operation of a phase or network."@en .
+
+ofds-code:orgRole-supplier a skos:Concept ;
+    skos:inScheme ofds-code:OrganisationRole ;
+    skos:prefLabel "Supplier"@en ;
+    skos:definition "The organisation responsible for installing the cable for a span."@en .
+
+ofds-code:orgRole-wayleaveGrantor a skos:Concept ;
+    skos:inScheme ofds-code:OrganisationRole ;
+    skos:prefLabel "Wayleave grantor"@en ;
+    skos:definition "The entity that grants a network operator the legal right to install, maintain, or operate telecommunications infrastructure on, over, or under property or assets."@en .
+
+### spanSupportingInfrastructure
+ofds-code:SpanSupportingInfrastructure a skos:ConceptScheme ;
+    skos:prefLabel "Span Supporting Infrastructure"@en ;
+    dcterms:description "The type of supporting infrastructure for a span."@en .
+
+ofds-code:spanInfra-duct a skos:Concept ;
+    skos:inScheme ofds-code:SpanSupportingInfrastructure ;
+    skos:prefLabel "Duct"@en ;
+    skos:definition "A protective and hollow pipe or conduit used to house, organise and shield fibre optic cables from environmental hazards and mechanical damage."@en .
+
+ofds-code:spanInfra-none a skos:Concept ;
+    skos:inScheme ofds-code:SpanSupportingInfrastructure ;
+    skos:prefLabel "None"@en ;
+    skos:definition "The transmission medium is directly buried in the ground."@en .
+
+ofds-code:spanInfra-pipe a skos:Concept ;
+    skos:inScheme ofds-code:SpanSupportingInfrastructure ;
+    skos:prefLabel "Pipe"@en ;
+    skos:definition "A tube used to convey water, gas, oil, or other fluid substances."@en .
+
+ofds-code:spanInfra-pole a skos:Concept ;
+    skos:inScheme ofds-code:SpanSupportingInfrastructure ;
+    skos:prefLabel "Pole"@en ;
+    skos:definition "A support commonly used to carry aerial fibre optic cables or for joint use with electrical power cables in distribution/middle-mile networks."@en .
+
+ofds-code:spanInfra-pylon a skos:Concept ;
+    skos:inScheme ofds-code:SpanSupportingInfrastructure ;
+    skos:prefLabel "Pylon"@en ;
+    skos:definition "A tall tower-like structure used for carrying electricity cables high above the ground in transmission/backbone networks. Also known as a transmission tower."@en .
+
+### spanTechnologies
+ofds-code:SpanTechnologies a skos:ConceptScheme ;
+    skos:prefLabel "Span Technologies"@en ;
+    dcterms:description "The technologies used on a span."@en .
+
+ofds-code:spanTech-dwdm a skos:Concept ;
+    skos:inScheme ofds-code:SpanTechnologies ;
+    skos:prefLabel "Dense Wavelength Division Multiplexing"@en ;
+    skos:definition "A technology that multiplexes a number of optical carrier signals onto a single optical fibre by using different wavelengths."@en .
+
+ofds-code:spanTech-sdh a skos:Concept ;
+    skos:inScheme ofds-code:SpanTechnologies ;
+    skos:prefLabel "Synchronous Digital Hierarchy"@en ;
+    skos:definition "A standardised protocol for transferring multiple digital bit streams synchronously over optical fibre. SDH is used worldwide, with the exception of the US and Canada."@en .
+
+ofds-code:spanTech-sonet a skos:Concept ;
+    skos:inScheme ofds-code:SpanTechnologies ;
+    skos:prefLabel "Synchronous Optical Networking"@en ;
+    skos:definition "A standardised protocol for transferring multiple digital bit streams synchronously over optical fibre. SONET is used in the US and Canada."@en .
+
+ofds-code:spanTech-tdm a skos:Concept ;
+    skos:inScheme ofds-code:SpanTechnologies ;
+    skos:prefLabel "Time Division Multiplexing"@en ;
+    skos:definition "A technology that multiplexes a number of optical carrier signals onto a single optical fibre by using different arrival times."@en .
+
+
+#################################################################
+# Closed Codelists
+#################################################################
+
+### deployment
+ofds-code:Deployment a skos:ConceptScheme ;
+    skos:prefLabel "Deployment"@en ;
+    dcterms:description "The physical deployment of a span."@en .
+
+ofds-code:deployment-aboveGround a skos:Concept ;
+    skos:inScheme ofds-code:Deployment ;
+    skos:prefLabel "Above ground"@en ;
+    skos:definition "This span is deployed above ground. For example, aerial deployment along poles or using optical groundwire."@en .
+
+ofds-code:deployment-belowGround a skos:Concept ;
+    skos:inScheme ofds-code:Deployment ;
+    skos:prefLabel "Below ground"@en ;
+    skos:definition "This span is deployed below ground. For example, cable that is routed through a duct buried in a trench or run through a sewer."@en .
+
+### fibreType
+ofds-code:FibreType a skos:ConceptScheme ;
+    skos:prefLabel "Fibre Type"@en ;
+    dcterms:description "The type of optical fibre."@en .
+
+ofds-code:fibreType-G651_1 a skos:Concept ;
+    skos:inScheme ofds-code:FibreType ;
+    skos:prefLabel "G.651.1"@en ;
+    skos:definition "A 50/125 µm multimode graded index optical fibre cable for the optical access network that conforms to ITU-T recommendation G.651.1."@en .
+
+ofds-code:fibreType-G652 a skos:Concept ;
+    skos:inScheme ofds-code:FibreType ;
+    skos:prefLabel "G.652"@en ;
+    skos:definition "A single-mode optical fibre and cable that conforms to ITU-T recommendation G.652."@en .
+
+ofds-code:fibreType-G653 a skos:Concept ;
+    skos:inScheme ofds-code:FibreType ;
+    skos:prefLabel "G.653"@en ;
+    skos:definition "A dispersion-shifted, single-mode optical fibre and cable that conforms to ITU-T recommendation G.653."@en .
+
+ofds-code:fibreType-G654 a skos:Concept ;
+    skos:inScheme ofds-code:FibreType ;
+    skos:prefLabel "G.654"@en ;
+    skos:definition "A cut-off shifted single-mode optical fibre and cable that conforms to ITU-T recommendation G.654."@en .
+
+ofds-code:fibreType-G655 a skos:Concept ;
+    skos:inScheme ofds-code:FibreType ;
+    skos:prefLabel "G.655"@en ;
+    skos:definition "A non-zero dispersion-shifted single-mode optical fibre and cable that conforms to ITU-T recommendation G.655."@en .
+
+ofds-code:fibreType-G656 a skos:Concept ;
+    skos:inScheme ofds-code:FibreType ;
+    skos:prefLabel "G.656"@en ;
+    skos:definition "A fibre and cable with non-zero dispersion for wideband optical transport that conforms to ITU-T recommendation G.656."@en .
+
+ofds-code:fibreType-G657 a skos:Concept ;
+    skos:inScheme ofds-code:FibreType ;
+    skos:prefLabel "G.657"@en ;
+    skos:definition "A bending-loss insensitive single-mode optical fibre and cable that conforms to ITU-T recommendation G.657."@en .
+
+### nodeStatus
+ofds-code:NodeStatus a skos:ConceptScheme ;
+    skos:prefLabel "Node Status"@en ;
+    dcterms:description "The status of a node."@en .
+
+ofds-code:nodeStatus-proposed a skos:Concept ;
+    skos:inScheme ofds-code:NodeStatus ;
+    skos:prefLabel "Proposed"@en ;
+    skos:definition "Planning for the node is at an early stage and financing for its construction is not yet finalised."@en .
+
+ofds-code:nodeStatus-planned a skos:Concept ;
+    skos:inScheme ofds-code:NodeStatus ;
+    skos:prefLabel "Planned"@en ;
+    skos:definition "Planning for the node is at an advanced stage and financing for its construction is finalised."@en .
+
+ofds-code:nodeStatus-underConstruction a skos:Concept ;
+    skos:inScheme ofds-code:NodeStatus ;
+    skos:prefLabel "Under construction"@en ;
+    skos:definition "Construction of the passive physical infrastructure for the node is in progress."@en .
+
+ofds-code:nodeStatus-inactive a skos:Concept ;
+    skos:inScheme ofds-code:NodeStatus ;
+    skos:prefLabel "Inactive"@en ;
+    skos:definition "Construction of the passive network infrastructure is complete, but the node is not yet operational."@en .
+
+ofds-code:nodeStatus-operational a skos:Concept ;
+    skos:inScheme ofds-code:NodeStatus ;
+    skos:prefLabel "Operational"@en ;
+    skos:definition "The active network infrastructure for at least one network provider at the node is live and carrying traffic."@en .
+
+ofds-code:nodeStatus-decommissioned a skos:Concept ;
+    skos:inScheme ofds-code:NodeStatus ;
+    skos:prefLabel "Decommissioned"@en ;
+    skos:definition "The node is no longer operational."@en .
+
+### spanStatus
+ofds-code:SpanStatus a skos:ConceptScheme ;
+    skos:prefLabel "Span Status"@en ;
+    dcterms:description "The status of a span."@en .
+
+ofds-code:spanStatus-proposed a skos:Concept ;
+    skos:inScheme ofds-code:SpanStatus ;
+    skos:prefLabel "Proposed"@en ;
+    skos:definition "Planning for the span is at an early stage and financing for its construction is not yet finalised."@en .
+
+ofds-code:spanStatus-planned a skos:Concept ;
+    skos:inScheme ofds-code:SpanStatus ;
+    skos:prefLabel "Planned"@en ;
+    skos:definition "Planning for the span is at an advanced stage and financing for its construction is finalised."@en .
+
+ofds-code:spanStatus-underConstruction a skos:Concept ;
+    skos:inScheme ofds-code:SpanStatus ;
+    skos:prefLabel "Under construction"@en ;
+    skos:definition "Construction of the passive physical infrastructure for the span is in progress."@en .
+
+ofds-code:spanStatus-inactive a skos:Concept ;
+    skos:inScheme ofds-code:SpanStatus ;
+    skos:prefLabel "Inactive"@en ;
+    skos:definition "Construction of the passive network infrastructure is complete, but the span is not yet operational."@en .
+
+ofds-code:spanStatus-operational a skos:Concept ;
+    skos:inScheme ofds-code:SpanStatus ;
+    skos:prefLabel "Operational"@en ;
+    skos:definition "The active network infrastructure for at least one network provider on the span is live and carrying traffic."@en .
+
+ofds-code:spanStatus-decommissioned a skos:Concept ;
+    skos:inScheme ofds-code:SpanStatus ;
+    skos:prefLabel "Decommissioned"@en ;
+    skos:definition "The span is no longer operational."@en .
+
+### transmissionMedium
+ofds-code:TransmissionMedium a skos:ConceptScheme ;
+    skos:prefLabel "Transmission Medium"@en ;
+    dcterms:description "The physical media of a span."@en .
+
+ofds-code:transmissionMedium-coaxial a skos:Concept ;
+    skos:inScheme ofds-code:TransmissionMedium ;
+    skos:prefLabel "Coaxial cable"@en ;
+    skos:definition "The physical media of this span is coaxial cable."@en .
+
+ofds-code:transmissionMedium-copper a skos:Concept ;
+    skos:inScheme ofds-code:TransmissionMedium ;
+    skos:prefLabel "Copper wire"@en ;
+    skos:definition "The physical media of this span is copper wire."@en .
+
+ofds-code:transmissionMedium-fibre a skos:Concept ;
+    skos:inScheme ofds-code:TransmissionMedium ;
+    skos:prefLabel "Fibre optic cable"@en ;
+    skos:definition "The physical media of this span is fibre optic cable."@en .
+
+ofds-code:transmissionMedium-microwave a skos:Concept ;
+    skos:inScheme ofds-code:TransmissionMedium ;
+    skos:prefLabel "Microwave radio"@en ;
+    skos:definition "The physical media of this span is microwave radio."@en .

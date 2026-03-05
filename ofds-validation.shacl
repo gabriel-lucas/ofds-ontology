@@ -1,0 +1,127 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ofds: <https://standard.ofds.info/ontology#> .
+@prefix ofds-code: <https://standard.ofds.info/codelist/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://standard.ofds.info/validation>
+    a owl:Ontology ;
+    rdfs:label "Open Fiber Data Standard (OFDS) SHACL Validation Shapes"@en .
+
+#################################################################
+# Core Entity Shapes
+#################################################################
+
+ofds:NetworkShape
+    a sh:NodeShape ;
+    sh:targetClass ofds:Network ;
+    sh:severity sh:Violation ;
+    sh:property [
+        sh:path ofds:id ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "A Network must have exactly one unique identifier (ofds:id) of type xsd:string."@en ;
+    ] ;
+    sh:property [
+        sh:path ofds:name ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+        sh:message "A Network can have at most one name of type xsd:string."@en ;
+    ] .
+
+ofds:PhaseShape
+    a sh:NodeShape ;
+    sh:targetClass ofds:Phase ;
+    sh:severity sh:Violation ;
+    sh:property [
+        sh:path ofds:id ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ] .
+
+ofds:NodeShape
+    a sh:NodeShape ;
+    sh:targetClass ofds:Node ;
+    sh:severity sh:Violation ;
+    sh:property [
+        sh:path ofds:id ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ] ;
+    sh:property [
+        sh:path ofds:status ;
+        sh:nodeKind sh:IRI ;
+        sh:class skos:Concept ;
+        sh:message "The status of a node must be an IRI concept from the nodeStatus codelist."@en ;
+    ] .
+
+ofds:SpanShape
+    a sh:NodeShape ;
+    sh:targetClass ofds:Span ;
+    sh:severity sh:Violation ;
+    sh:property [
+        sh:path ofds:id ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ] ;
+    sh:property [
+        sh:path ofds:startsAt ;
+        sh:class ofds:Node ;
+        sh:message "A span must start at a Node."@en ;
+    ] ;
+    sh:property [
+        sh:path ofds:endsAt ;
+        sh:class ofds:Node ;
+        sh:message "A span must end at a Node."@en ;
+    ] ;
+    sh:property [
+        sh:path ofds:status ;
+        sh:nodeKind sh:IRI ;
+        sh:class skos:Concept ;
+        sh:message "The status of a span must be an IRI concept from the spanStatus codelist."@en ;
+    ] .
+
+ofds:OrganisationShape
+    a sh:NodeShape ;
+    sh:targetClass ofds:Organisation ;
+    sh:severity sh:Violation ;
+    sh:property [
+        sh:path ofds:id ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ] ;
+    sh:property [
+        sh:path ofds:name ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:message "An Organisation must have a name."@en ;
+    ] .
+
+ofds:WayleaveShape
+    a sh:NodeShape ;
+    sh:targetClass ofds:Wayleave ;
+    sh:severity sh:Violation ;
+    sh:property [
+        sh:path ofds:id ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ] .
+
+ofds:ContractShape
+    a sh:NodeShape ;
+    sh:targetClass ofds:Contract ;
+    sh:severity sh:Violation ;
+    sh:property [
+        sh:path ofds:id ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ] .
